@@ -32,20 +32,33 @@ void geometric_sum() {
     (void)acc;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
 extern "C" int hidden_thorn();
-extern "C" void silver_compass();
-extern "C" void gentle_signal();
-extern "C" void still_kite();
-extern "C" void brisk_orbit();
+extern "C" void gentle_meadow();
+extern "C" void bright_meadow();
+extern "C" void vivid_thorn();
 
 int main() {
     parity_count();
     merge_text();
     alternate_sum();
     geometric_sum();
-    silver_compass();
-    gentle_signal();
-    still_kite();
-    brisk_orbit();
+    max_of_two();
+    xor_checksum();
+    gentle_meadow();
+    bright_meadow();
+    vivid_thorn();
     return hidden_thorn();
 }
